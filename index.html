@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Ajay Lakkuntla | Data Engineer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- ================= BOOTSTRAP (layout, grid, navbar, carousel) ================= -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <!-- ================= ICONS ================= -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+  <!-- ================= GOOGLE FONTS ================= -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter&display=swap"
+    rel="stylesheet" />
+
+  <!-- ================= YOUR MAIN STYLES ================= -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+
+
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80" tabindex="0">
+
+
+
+  <!-- ================= FLOATING STICKERS (background layer) ================= -->
+  <div class="gradient-ball ball1"></div>
+  <div class="gradient-ball ball2"></div>
+  <div class="gradient-ball ball3"></div>
+
+  <!-- ================= NAV BAR (Bootstrap) ================= -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-orange" href="#home">Ajay Lakkuntla</a>
+
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto gap-3">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="#others">More Info</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO ================= -->
+  <section id="home" class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center">
+
+        <div class="col-md-7 hero-content">
+          <h1 class="fw-bold display-5">
+            Hi, I'm <span class="hero-name">Ajay Lakkuntla</span>
+          </h1>
+          <h4 class="mb-3 profession-text"><span id="typed-profession"></span><span class="typed-cursor">|</span></h4>
+          <p class="lead">
+            Crafting intelligent, scalable software and analytics solutions that drive smarter outcomes.
+          </p>
+
+          <!-- Resume Buttons -->
+          <div class="hero-buttons mt-4">
+            <a href="Resume/Ajay_L_Resume.pdf" class="btn btn-orange btn-resume btn-download" download>
+              <i class="fa-solid fa-download"></i> Download Resume
+            </a>
+
+            <a href="Resume/Ajay_L_Resume.pdf" class="btn btn-outline-orange btn-resume" target="_blank">
+              <i class="fa-solid fa-eye"></i> View Resume
+            </a>
+          </div>
+
+
+          <!-- Social Icons -->
+          <div class="hero-socials mt-4">
+            <a href="https://www.linkedin.com/in/varsha-725987257/" target="_blank" class="social-icon"><i
+                class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/Varshavars" target="_blank" class="social-icon"><i
+                class="fab fa-github"></i></a>
+            <a href="https://leetcode.com/u/Varsha_27_/" target="_blank" class="social-icon"><i
+                class="fa-solid fa-code"></i></a>
+            <a href="mailto:varsha.gentechi@gmail.com" class="social-icon"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="col-md-5 text-center">
+          <img src="images/varsha.png" class="hero-img" alt="Varsha" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= ABOUT ME ================= -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title text-center">About Me</h2>
+      <p class="about-tagline">Turning enterprise data into clear decisions, scalable analytics, and automated business
+        outcomes.</p>
+      <div class="about-card mt-4">
+        <div class="about-copy">
+          <p>Master’s graduate in <span class="focus">Business Analytics</span> from Webster University with four years
+            of experience working with data, analytical methods, and business intelligence tools. Professional
+            experience includes roles in market insights, <span class="focus">data engineering</span>, and database
+            administration, supporting enterprise data environments and analytical initiatives across cross-functional
+            teams.</p>
+          <p>Work has involved data preparation, validation, and statistical evaluation using tools such as <span
+              class="focus">SQL</span>, <span class="focus">Python</span>, <span class="focus">R</span>, and <span
+              class="focus">Excel</span>, along with the development of interactive dashboards and analytical reports
+            using <span class="focus">Power BI</span> and <span class="focus">Tableau</span>. Responsibilities have
+            included <span class="focus">ETL data processing</span>, database management, dimensional modeling, and data
+            visualization, enabling structured analysis of large datasets and supporting operational planning.</p>
+          <p>Experience also includes conducting market and competitor analysis, regression modeling, forecasting, and
+            KPI evaluation to identify trends and inform business strategy. Analytical outputs have been used to support
+            reporting, performance evaluation, and decision processes within enterprise environments.</p>
+          <p>I’m passionate about the power of data and technology to shape smarter decisions and better outcomes. My
+            interests span from <span class="focus">Data Engineering</span> and <span class="focus">Predictive
+              Modeling</span> to building interactive dashboards and automating workflows. I’m currently expanding my
+            expertise in <span class="focus">SQL</span>, <span class="focus">Python</span>, <span class="focus">Power
+              BI</span>, and cloud platforms, while preparing to take on real-world projects in <span
+              class="focus">AI-driven analytics</span> and data product development. Explore my portfolio to see what
+            I’ve built so far—and let’s connect to bring ideas to life with data!</p>
+        </div>
+        <div class="about-highlights">
+          <div class="highlight-pill">Enterprise Data Environments</div>
+          <div class="highlight-pill">Interactive Dashboards</div>
+          <div class="highlight-pill">ETL & Dimensional Modeling</div>
+          <div class="highlight-pill">Market Analysis & Forecasting</div>
+          <div class="highlight-pill">SQL, Python, R, Excel</div>
+          <div class="highlight-pill">Power BI & Tableau</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= WORK EXPERIENCE ================= -->
+  <section id="experience" class="section bg-soft">
+    <div class="container">
+      <h2 class="section-title text-center">Work Experience</h2>
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-12">
+          <div class="card post-card exp-card">
+            <div class="card-body">
+              <h5>DraftKings Inc. – Business Analyst</h5>
+              <span class="exp-duration">Jul 2024 – Present</span>
+              <span class="exp-tech">Business Analysis · Jira · UAT · Process Mapping · Data Validation</span>
+              <ul class="exp-list">
+                <li>Developed detailed business requirements by gathering input from product owners and operational
+                  teams for platform enhancements in a digital entertainment environment.</li>
+                <li>Created clear, testable user stories and acceptance criteria for features within enterprise systems
+                  supporting gaming operations, using tools like Jira.</li>
+                <li>Mapped current and future state business processes, identifying areas for improvement and
+                  standardization across integrated platforms used for digital products.</li>
+                <li>Planned and conducted user acceptance testing (UAT) for system deployments, supporting users and
+                  triaging identified defects to ensure solution quality.</li>
+                <li>Contributed to Scrum-based software development teams, facilitating backlog refinement sessions to
+                  align technical solutions with business objectives.</li>
+                <li>Supported the configuration, testing, and deployment activities for updates to core business
+                  applications, maintaining system stability and platform functionality.</li>
+                <li>Assisted with data analysis, mapping, and validation efforts for integrations between various
+                  enterprise systems, ensuring consistent information flow for reporting.</li>
+                <li>Developed and maintained comprehensive system documentation, user guides, and knowledge base
+                  articles to support ongoing system adoption and usage.</li>
+                <li>Identified opportunities to improve operational efficiency and data quality through automation and
+                  process standardization within the gaming platform ecosystem.</li>
+                <li>Communicated effectively with both technical developers and non-technical business stakeholders,
+                  translating complex ideas into clear requirements for digital initiatives.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <div class="card post-card exp-card">
+            <div class="card-body">
+              <h5>Hover – Data Analyst</h5>
+              <span class="exp-duration">Sep 2021 – Jul 2023</span>
+              <span class="exp-tech">SQL · Python · BigQuery · Datadog · Looker</span>
+              <ul class="exp-list">
+                <li>Developed complex SQL queries in BigQuery to extract and process raw property measurement data,
+                  supporting analytical needs for business intelligence.</li>
+                <li>Implemented data validation routines using SQL and Python scripts, enhancing the reliability of
+                  incoming 3D measurement datasets for critical applications.</li>
+                <li>Improved data monitoring systems by creating custom alerts in Datadog for anomalies in data
+                  pipelines, ensuring operational stability for data processing.</li>
+                <li>Provided data-driven insights through Looker reports, which directly informed decision-making for
+                  product development and feature prioritization within property modeling.</li>
+                <li>Gathered and documented detailed business requirements from stakeholders for enhancements to 3D
+                  property modeling tools and internal data platforms.</li>
+                <li>Created clear, testable user stories and acceptance criteria for features supporting property data
+                  capture and analysis workflows in an agile environment.</li>
+                <li>Mapped current and future state processes for integrating new data sources into property measurement
+                  systems, identifying areas for automation and efficiency.</li>
+                <li>Planned and executed user acceptance testing for updates to enterprise systems, supporting users and
+                  triaging defects to ensure solution quality for property data initiatives.</li>
+                <li>Contributed in Scrum-based software development teams, facilitating backlog refinement sessions to
+                  align technical solutions with business objectives for new features.</li>
+                <li>Assisted in data analysis, mapping, and validation efforts for integrations between various
+                  enterprise platforms supporting construction and insurance workflows.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2 class="section-title text-center">Projects</h2>
+
+      <div class="row g-4">
+
+        <!-- SHOUT -->
+        <div class="col-md-6">
+          <div class="card post-card project-card">
+
+            <div class="project-img">
+              <img src="images/shout.png" alt="SHOUT App">
+            </div>
+
+            <div class="card-body">
+              <h5>SHOUT – Safety Mobile App</h5>
+              <small class="project-tech">Android Java, Android Studio, XML</small>
+              <p>
+                A personal safety app that sends emergency alerts with real-time location
+                in offline mode within 2 seconds, with a false-alarm prevention system
+                reducing accidental triggers by 30%.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- WORD WHIZ -->
+        <div class="col-md-6">
+          <div class="card post-card project-card">
+
+            <div class="project-img">
+              <img src="images/wordwhiz.png" alt="Word Whiz Game">
+            </div>
+
+            <div class="card-body">
+              <h5>WORD-WHIZ – Guess the Word Game</h5>
+              <small class="project-tech">Spring Boot, HTML, CSS, STS4</small>
+              <p>
+                A Spring-based word guessing game that boosts engagement by 25% using
+                restricted attempts and improved long-term retention by 20%
+                through a competitive scoring system.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="section bg-soft">
+    <div class="container">
+      <h2 class="section-title text-center">Skills</h2>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="skill-map">
+            <div class="skill-center">
+              <h3>Skills</h3>
+              <p>Core analytics, reporting, and technical tools connected into a single skills network.</p>
+            </div>
+
+            <div class="skill-node node-1">
+              <h5>Data Analytics Tools & Techniques</h5>
+              <p>Power BI, Tableau, Advanced Excel, Dashboard Development, KPI Reporting, Business Intelligence
+                Reporting</p>
+            </div>
+
+            <div class="skill-node node-2">
+              <h5>Programming & Data Analysis</h5>
+              <p>SQL, Python, R Programming, Statistical Analysis, Regression, Forecasting, Exploratory Data Analysis,
+                Data Mining</p>
+            </div>
+
+            <div class="skill-node node-3">
+              <h5>Data Engineering & Database Tools</h5>
+              <p>Data Modeling, Data Cleaning, ETL Concepts, Database Management, ERD, Data Warehousing Concepts</p>
+            </div>
+
+            <div class="skill-node node-4">
+              <h5>Business Intelligence & Analytics</h5>
+              <p>RapidMiner, Alteryx, SAP, Salesforce, PowerPoint, Business Intelligence Tools</p>
+            </div>
+
+            <div class="skill-node node-5">
+              <h5>Construction & Domain Knowledge</h5>
+              <p>Project Controls, Cost Estimation, Budget Tracking, Schedule Monitoring, Resource Utilization Analysis
+              </p>
+            </div>
+
+            <div class="skill-node node-6">
+              <h5>Engineering & Technical Tools</h5>
+              <p>STAAD Pro, AutoCAD, Revit</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= EDUCATION ================= -->
+  <section id="education" class="section">
+    <div class="container">
+      <h2 class="section-title text-center">Education</h2>
+
+      <div class="education-grid">
+
+        <article class="edu-block">
+          <div class="edu-header">
+            <div class="edu-logo edu-logo-webster" aria-label="Webster University logo">W</div>
+            <div>
+              <p class="edu-level">Master of Science in Business Analytics</p>
+              <h3 class="edu-institution">Webster University</h3>
+              <p class="edu-gpa">GPA 4.0 / 4.0</p>
+            </div>
+          </div>
+
+          <div class="edu-meta">
+            <span>Aug 2023 - May 2025</span>
+            <span>Webster University</span>
+          </div>
+
+          <div class="edu-highlight">Data analytics-driven graduate program with deep expertise in business
+            intelligence, machine learning, ERP, and decision support.</div>
+
+          <div class="edu-subtitle">Key Courses</div>
+          <ul class="edu-list">
+            <li>Data Analysis for Business Management – Insights, Decision-making, Excel</li>
+            <li>Machine Learning for Business Analytics – Classification, Prediction, Modeling</li>
+            <li>Data Visualization – Dashboards, Charts, Storytelling</li>
+            <li>Extract Transform &amp; Load – Integration, Cleaning, Automation</li>
+            <li>Managing Finances – Budgeting, Forecasting, Valuation</li>
+            <li>Database Systems – SQL, Schema, Queries</li>
+            <li>Enterprise Resource Management – Workflow, Resources, Integration</li>
+            <li>Integrated Business Process and ERP – SAP, Operations, Optimization</li>
+            <li>Systems, Applications, and Products in Data Processing – Modules, Reporting, Transactions</li>
+            <li>Marketing Analytics – Segmentation, Campaigns, Metrics</li>
+            <li>Foundations of Data Science – Statistics, Python, Algorithms</li>
+          </ul>
+        </article>
+
+        <article class="edu-block">
+          <div class="edu-header">
+            <div class="edu-logo edu-logo-gni" aria-label="Guru Nanak Institutions logo">GNI</div>
+            <div>
+              <p class="edu-level">B.Tech in Civil Engineering</p>
+              <h3 class="edu-institution">Guru Nanak Institutions Technical Campus</h3>
+              <p class="edu-gpa">Hyderabad</p>
+            </div>
+          </div>
+
+          <div class="edu-meta">
+            <span>Aug 2020 - May 2024</span>
+            <span>Guru Nanak Institutions Technical Campus</span>
+          </div>
+
+          <div class="edu-highlight">Strong foundation in engineering fundamentals with a growing focus on analytics,
+            project planning, and system optimization.</div>
+
+          <div class="edu-subtitle">Key Courses</div>
+          <ul class="edu-list">
+            <li>Engineering Mathematics – Statistics, Probability, Calculus</li>
+            <li>Computer Programming – Logic, C Language, Basics</li>
+            <li>Project Management – Planning, Costing, Scheduling</li>
+            <li>Surveying – Data Collection, Accuracy, Mapping</li>
+            <li>Environmental Engineering – Analysis, Reporting, Compliance</li>
+            <li>Transportation Engineering – Data, Design, Modeling</li>
+            <li>Construction Planning – Estimation, Resources, Monitoring</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================= ACHIEVEMENTS ================= -->
+
+  <section id="achievements" class="section bg-soft">
+    <div class="container">
+      <h2 class="section-title text-center">Achievements</h2>
+
+      <div id="achievementCarousel" class="carousel slide mx-auto" data-bs-ride="carousel" style="width:100%;">
+
+        <div class="carousel-inner">
+
+          <!-- MEGATHON -->
+          <div class="carousel-item active">
+            <div class="achievement-card">
+              <div class="achievement-img">
+                <img src="images/megathon.png" alt="MEGATHON Hackathon">
+              </div>
+
+              <div class="achievement-text">
+                <h5>MEGATHON – IIIT Hyderabad</h5>
+                <p>
+                  Secured <b>4th position</b> in a 24-hour national hackathon by building
+                  an innovative software solution under intense time constraints (2023).
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chess -->
+          <div class="carousel-item">
+            <div class="achievement-card">
+              <div class="achievement-img">
+                <img src="images/chess.png" alt="CHESS">
+              </div>
+              <div class="achievement-text">
+                <h5>Chess Champion – SMEC</h5>
+                <p>
+                  Won the College Annual Sports Day Chess Championship twice (2023 & 2024),
+                  demonstrating strategic thinking, focus, and consistency.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- GDSC -->
+          <div class="carousel-item">
+            <div class="achievement-card">
+              <div class="achievement-img">
+                <img src="images/gdsc.png" alt="GDBC">
+              </div>
+              <div class="achievement-text">
+                <h5>GDSC Study Jams – Google</h5>
+                <p>
+                  Successfully completed Google Developer Student Club Study Jams,
+                  gaining hands-on exposure to modern development tools and best practices (2024).
+                </p>
+              </div>
+            </div>
+          </div>
+
+
+          <!-- Debugging -->
+          <div class="carousel-item">
+            <div class="achievement-card">
+              <div class="achievement-img">
+                <img src="images/debug.png" alt="Debugger Winner">
+              </div>
+              <div class="achievement-text">
+                <h5>Code Debugging Winner – SMEC</h5>
+                <p>
+                  Recognized for identifying and fixing complex bugs efficiently in a
+                  competitive coding environment (2023).
+                </p>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#achievementCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#achievementCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ================= MORE ABOUT ME ================= -->
+  <section id="others" class="section">
+    <div class="container">
+      <h2 class="section-title text-center">More About Me</h2>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+          <div class="about-card">
+            <h4>Beyond Code ✨</h4>
+
+            <p>
+              I’m originally from <b>Uttar Pradesh</b> and currently based in <b>Hyderabad</b>.
+              I enjoy exploring new technologies, connecting with people, and continuously
+              learning through real-world experiences.
+            </p>
+
+            <p>
+              Beyond coding, I’m deeply interested in <b>content creation, reel making, and photography</b>.
+              I share my creative work on Instagram —
+              <a href="https://www.instagram.com/me_a_nightwalker_/" target="_blank" class="insta-link">
+                @me_a_nightwalker_
+              </a>.
+              I also enjoy <b>watching anime</b> and maintaining an active lifestyle through
+              regular <b>gym workouts</b>. I love blending creativity with technology and
+              expressing ideas both visually and technically.
+            </p>
+
+            <p>
+              I’ve actively participated in several <b>hackathons</b> and <b>technical events</b>,
+              which strengthened my problem-solving skills, teamwork, and ability to
+              communicate effectively under pressure.
+            </p>
+
+            <p>
+              Above all, I have a strong passion for learning — whether it’s mastering a new
+              programming concept, exploring a creative skill, or taking on a fresh challenge
+              that pushes me to grow.
+            </p>
+
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============== FOOTER ============================== -->
+  <footer class="footer">
+    <div class="container text-center">
+
+      <!-- Social Icons -->
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/varsha-725987257/" target="_blank" class="social-icon" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+
+        <a href="https://github.com/Varshavars" target="_blank" class="social-icon" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+
+        <a href="https://leetcode.com/u/Varsha_27_/" target="_blank" class="social-icon" title="LeetCode">
+          <i class="fa-solid fa-code"></i>
+        </a>
+
+        <a href="mailto:varsha.gentechi@gmail.com" class="social-icon" title="Gmail">
+          <i class="fa-solid fa-envelope"></i>
+        </a>
+      </div>
+
+      <!-- Copyright -->
+      <p class="mt-3">
+        © 2026 Varsha | Java Full Stack Developer
+      </p>
+
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
